@@ -1,1 +1,2 @@
-Welcome to the 2025_cpp_Team4 wiki!
+4조
+김성민, 이유진, 박태석, 강민혁, 정재열
