@@ -1,6 +1,6 @@
 # 4조
 김성민, 이유진, 박태석, 강민혁, 정재열
 
-[1. c와 cpp의 차이점](https://github.com/cppTeam4/2025_cpp_Team4/wiki/1.-c%EC%99%80-cpp%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)<br>
-[2. OOP (객체지향 프로그래밍)](https://github.com/cppTeam4/2025_cpp_Team4/wiki/2.-OOP-(%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D))<br>
-[3. 메모리 구조 스터디 학습](https://github.com/cppTeam4/2025_cpp_Team4/wiki/3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5)
+* [1. c와 cpp의 차이점](https://github.com/cppTeam4/2025_cpp_Team4/wiki/1.-c%EC%99%80-cpp%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)<br>
+* [2. OOP (객체지향 프로그래밍)](https://github.com/cppTeam4/2025_cpp_Team4/wiki/2.-OOP-(%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D))<br>
+* [3. 메모리 구조 스터디 학습](https://github.com/cppTeam4/2025_cpp_Team4/wiki/3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5)
