@@ -3,5 +3,5 @@
 
 * [1. c와 cpp의 차이점](https://github.com/cppTeam4/2025_cpp_Team4/wiki/1.-c%EC%99%80-cpp%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)<br>
 * [2. OOP (객체지향 프로그래밍)](https://github.com/cppTeam4/2025_cpp_Team4/wiki/2.-OOP-(%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D))<br>
-* [3. 메모리 구조 스터디 학습](https://github.com/cppTeam4/2025_cpp_Team4/wiki/3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5)
+* [3. 메모리 구조 스터디 학습](https://github.com/cppTeam4/2025_cpp_Team4/wiki/3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5)<br>
 * [6. 복사생성자, 복사대입연산자, shallow copy, deep copy](https://github.com/cppTeam4/2025_cpp_Team4/wiki/6%EC%A3%BC%EC%B0%A8)-%EB%B3%B5%EC%82%AC%EC%83%9D%EC%84%B1%EC%9E%90,-%EB%B3%B5%EC%82%AC%EB%8C%80%EC%9E%85%EC%97%B0%EC%82%B0%EC%9E%90,-shallow-copy,-deep-copy)
