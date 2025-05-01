@@ -11,7 +11,7 @@ https://github.com/cppTeam4/2025_cpp_Team4/wiki/2.-OOP-(%EA%B0%9D%EC%B2%B4%EC%A7
 
 ## 3주차
 **[메모리 구조 스터디 학습]**<br>
-https://github.com/cppTeam4/2025_cpp_Team4/wiki/3.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5<br>
+https://github.com/cppTeam4/2025_cpp_Team4/wiki/3%EC%A3%BC%EC%B0%A8.-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%95%99%EC%8A%B5<br>
 
 ## 6주차
 **[복사생성자, 복사대입연산자, shallow copy, deep copy]**<br>
