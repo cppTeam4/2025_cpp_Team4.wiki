@@ -3,7 +3,7 @@
 
 ## 1주차
 **[c와 cpp의 차이점]**<br>
-https://github.com/cppTeam4/2025_cpp_Team4/wiki/1.-c%EC%99%80-cpp%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90<br>
+https://github.com/cppTeam4/2025_cpp_Team4/wiki/1%EC%A3%BC%EC%B0%A8.-c%EC%99%80-cpp<br>
 
 ## 2주차
 **[OOP (객체지향 프로그래밍)]**<br>
